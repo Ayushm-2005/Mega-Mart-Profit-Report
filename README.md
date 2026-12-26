@@ -1,9 +1,5 @@
 📊 Mega Mart Profit Report Dashboard | Power BI Project
 
-"Power BI" (https://img.shields.io/badge/Tool-Power%20BI-yellow)
-"Project" (https://img.shields.io/badge/Project-Data%20Analytics-blue)
-"Status" (https://img.shields.io/badge/Status-Completed-success)
-
 🚀 Project Overview
 
 The Mega Mart Profit Report Dashboard is an interactive business intelligence project developed using Microsoft Power BI.
