@@ -9,6 +9,22 @@ The purpose of this project is to analyze and visualize Mega Mart's business per
 This dashboard provides a comprehensive view of business performance across different regions, product categories, sub-categories, and customer segments.
 
 It helps users understand sales distribution, identify profitable categories, compare regional performance, and explore business insights through interactive visualizations.
+## 💻 Dashboard Preview
+
+### Mega Mart Profit Report Dashboard
+
+This interactive dashboard provides a complete
+overview of sales, quantity, and profit performance.
+
+![Mega Mart Dashboard](Screenshot%202026-12-26%20150157.png)
+
+## 🎯 Key Performance Indicators
+
+| Metric | Value |
+|---|---:|
+| Total Sales | 2.30M |
+| Total Quantity | 38K |
+| Total Profit | 286.40K |
 
 🎯 Project Objectives
 
@@ -89,22 +105,7 @@ Includes a city-level slicer that allows users to filter the dashboard and explo
 - Business Intelligence: Presenting business performance insights.
 
 📷 Dashboard Preview
-## 💻 Dashboard Preview
 
-### Mega Mart Profit Report Dashboard
-
-This interactive dashboard provides a complete
-overview of sales, quantity, and profit performance.
-
-![Mega Mart Dashboard](Screenshot%202026-12-26%20150157.png)
-
-## 🎯 Key Performance Indicators
-
-| Metric | Value |
-|---|---:|
-| Total Sales | 2.30M |
-| Total Quantity | 38K |
-| Total Profit | 286.40K |
 
 The dashboard includes:
 
